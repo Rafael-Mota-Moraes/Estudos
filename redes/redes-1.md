@@ -157,3 +157,48 @@ Um protocolo criado para transferência de arquivos, utiliza a porta TCP 20 para
 
 ### Trivial File Transfer Protocol - TFTP
 Armazena arquivos funcionando como uma forma simples de backup e recuperação de arquivos.
+
+# Camada de Transporte
+- Protocolo TCP: Transmission Control Protocol
+- Protocolo UDP: User Datagram Protocol
+
+Na arquitetura TCP/IP, a camada de transporte apresenta dois protocolos princípais: TCP e UDP. AS principais funções de ambos são fazer o controle fim a fim do fluxo de informações, segmentar os dados vindos da camada de aplicaçãom e endereçar uma parta de serviço que esteja associada ao endereçamento lógico (endereço IP).
+
+## Protocolo TCP - *Transmission Control Protocol*
+
+O protocolo TCP é orientado à coneção, ou seja, é um protocolo que estabelece um circuito entre os dispositivos para que haja troca de informações entre duas aplicações e essa transmissão ocorra de forma ordenada.
+
+## *Three-Way Handshake*
+Para que uma conexão TCP seja estabelecida, é necessário um processo chamado Three-Way Handshake, em português, "aperto de mão em três vias", no qual o cliente envia uma solicitação de conexão por meio de uma mensagem de sincronismo (SYN). O servidor envia uma resposta do que entendeu à requisição (acknowledgment) com uma mensagem SYN+ACK e, por fim, o cliente responde com um ACK. Nesse momento está estabelecida uma conexão entre o cliente e o servidor.
+
+## Cabeçalho TCP
+Cabeçalho é um enunciado de mensagens transportadas de um dispositivo para o outro na rede de computadores e entre uma camada e outra dentro do mesmo dispositivo.
+
+## Protocolo UDP - *User Datagram Protocol*
+Usado para transporte rápido entre hosts TCP/IP, porém não forncece garantia de entrega.
+
+# Camada de Rede
+- Definição
+- Protocolo IPv4
+- Protocolo IPv6
+- Protocolo ICMP - Internet Control Message Protocol
+
+> O principal protocolo dessa camada é o IP, suas principais funções são: encaminhamento de pacotes, endereçamento, interconecção de redes, tratamento de erros, fragmentação de pacotesm controle de congestionamento e sequenciamento de pacotes. O endereçamento dos pacotes é uma função de conversão de endereços lógicos em endereceços físicos. A camada de rede também determina a rota que os pacotes seguirão para atingir seu destino, baseada em fatores como condição de trafego da rede e prioridades.
+
+## Protocolo IPv4
+Ele é o responsável pela comunicação entre os computadores pertencentes a redes TCP/IP lógicas diferentes. Provê um serviço sem conexão e não confiável entre equipamentos em uma estrutura de rede.A camada de rede usa o protocolo IP para atribuir um esquema de enderaçamento e a capacidade de rotear e tomar decisões sobre o caminho que os pacotes devem seguir para chegar a um destino.
+
+## Endereçamento
+Hoje, existem duas versões de endereçamento IP em uso nas redes: IPv4 e IPv6. O IPv4 é mais popylar ter uma quantidade muito grande de equipamentos que foram criados usando essa versão. Os 32 bits de um endereço IPv4 são divididos em 4 partes de 8 bits, ou seja, 4 octetos representados em decimal.
+
+## Classless Interdomain Routing - CIDR
+Criado para dar maior granularidade e flexibilidade às redes, sendo hoje largamente utilizado, ele não faz parte das classes A, B e C, uma vez que é praticamente impossível de se imaginar uma rede. Com as sub-redes, podemos moldar as nossas redes com tamanhos otimizados para um melhor aproveitamento dos escassos endereços IPs.
+
+## Variable Lenght Subnet Mask - VLSM
+O conceito de VLSM surgiu para otimizar ainda mais o uso do IPv4, pois mesmo com a divião das redes em sub-redes, seria possível ter um aproveitamento melhor, ele permite não utilizar máscaras de igual tamanho.
+
+## Protocolo IPv6.
+Surgiu devido ao esgotamento da disponibilidade de endereços IPv4.
+
+## Protocolo ICMP - Internet Control Message Protocol
+É um protocolo que foi criado para permitir o controle e relatar condições de erro ou de funcionamento da rede. O ICMP não corrige os erros que encontra, mas informa sobre eles e as condições da rede.
